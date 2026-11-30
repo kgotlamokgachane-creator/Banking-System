@@ -1,0 +1,11 @@
+.root { -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; -fx-font-size: 14px; }
+.backdrop { -fx-background-color: #e9eef5; }
+.card { -fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.15), 18, 0.1, 0, 4); }
+.title { -fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #12355b; }
+.muted { -fx-text-fill: #66717f; }
+.error { -fx-text-fill: #b3261e; }
+.header { -fx-background-color: #12355b; -fx-padding: 14 20 14 20; }
+.header-title { -fx-text-fill: white; -fx-font-size: 18px; -fx-font-weight: bold; }
+.total { -fx-font-weight: bold; -fx-text-fill: #12355b; }
+.button.primary { -fx-background-color: #1d6fb8; -fx-text-fill: white; -fx-font-weight: bold; }
+.button.primary:hover { -fx-background-color: #165a96; }
